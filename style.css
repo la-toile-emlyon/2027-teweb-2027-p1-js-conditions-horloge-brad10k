@@ -7,6 +7,9 @@ body {
    width: 100%;
    height: 100dvh;
    margin: 0;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
    transition: background-color 0.5s ease, color 0.5s ease;
    font-family: "Michroma", sans-serif;
    font-weight: 400;
@@ -20,20 +23,26 @@ body {
 
 /* Matin (6h - 12h) */
 .morning {
-   
+   /* background-color: #ffe9a8; */
+   background-image: url("assets/3XyZIOTRQCyLGbxjo0weUg.webp");
 }
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   
+    background-image: url("assets/5mqp7trvxov51.jpg");
 }
 
 /* Soir (18h - 21h) */
 .evening {
-   
+    background-image: url("assets/japanese-anime-city.png");
 }
 
 /* Nuit (21h - 6h) */
 .night {
-   
+    background-image: url("assets/cool-aesthetic-japanese-anime-city-o6nokrk4nduiinvx.jpg");
 }
+
+.night #clock {
+   color: white;
+}
+
